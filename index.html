@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusFlow | Productivity Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <div>
+            <h1>FocusFlow</h1>
+            <p>Your Personal Productivity Dashboard</p>
+        </div>
+
+        <button id="themeBtn">
+            🌙
+        </button>
+
+    </header>
+
+
+    <!-- Clock -->
+
+    <section class="card clock-card">
+
+        <h2 id="clock">
+            00:00:00
+        </h2>
+
+        <p id="date">
+            Monday, January 1
+        </p>
+
+    </section>
+
+
+
+    <!-- Daily Goal -->
+
+    <section class="card">
+
+        <div class="title">
+            <h3>🎯 Daily Goal</h3>
+        </div>
+
+        <div class="goal-box">
+
+            <input
+                type="text"
+                id="goalInput"
+                placeholder="What's your goal today?"
+            >
+
+            <button id="saveGoal">
+                Save Goal
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- Todo -->
+
+    <section class="card">
+
+        <div class="title">
+
+            <h3>✅ Today's Tasks</h3>
+
+        </div>
+
+        <div class="task-input">
+
+            <input
+                id="taskInput"
+                type="text"
+                placeholder="Add a task..."
+            >
+
+            <button id="addTask">
+                Add
+            </button>
+
+        </div>
+
+        <ul id="taskList">
+
+        </ul>
+
+    </section>
+
+
+
+
+
+    <!-- Progress -->
+
+    <section class="card">
+
+        <div class="title">
+
+            <h3>📈 Progress</h3>
+
+            <span id="progressText">
+                0%
+            </span>
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div id="progressFill"></div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <!-- Pomodoro -->
+
+    <section class="card">
+
+        <div class="title">
+
+            <h3>🍅 Pomodoro Timer</h3>
+
+        </div>
+
+        <h2 id="timer">
+            25:00
+        </h2>
+
+        <div class="timer-buttons">
+
+            <button id="startTimer">
+                Start
+            </button>
+
+            <button id="pauseTimer">
+                Pause
+            </button>
+
+            <button id="resetTimer">
+                Reset
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <!-- Notes -->
+
+    <section class="card">
+
+        <div class="title">
+
+            <h3>📝 Quick Notes</h3>
+
+        </div>
+
+        <textarea
+            id="notes"
+            placeholder="Write anything here..."
+        ></textarea>
+
+    </section>
+
+
+
+
+
+
+    <!-- Quote -->
+
+    <section class="card quote-card">
+
+        <p id="quote">
+            "Small progress is still progress."
+        </p>
+
+    </section>
+
+
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
